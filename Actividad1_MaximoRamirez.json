@@ -1,0 +1,17 @@
+{
+	"OrderID": 10254,
+	"Address": "Pelagio B. Luna 2036, San Andres, Provincia de Buenos Aires",
+	"Status": "En proceso",
+	"Articles": [
+	{
+		"Name": "Bateria de litio",
+		"Quantity": 2,
+		"Dangerous": true
+	},
+	{
+		"Name": "Caja de herramientas",
+		"Quantity": 1,
+		"Dangerous": false
+	}
+	]
+}
